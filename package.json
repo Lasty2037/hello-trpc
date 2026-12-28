@@ -1,0 +1,23 @@
+{
+  "name": "hello-trpc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Простой пример TypeScript и tRPC",
+  "author": "Ястребцова Таисия",
+  "scripts": {
+    "build": "tsc",
+    "hello": "node dist/hello.js",
+    "server": "node dist/server.js",
+    "client": "node dist/client.js",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@trpc/client": "^11.37.2",
+    "@trpc/server": "^11.37.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^5.9.3"
+  }
+}
